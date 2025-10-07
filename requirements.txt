@@ -1,0 +1,6 @@
+torch>=2.0
+torchvision>=0.15
+efficientnet_pytorch>=0.7.1
+matplotlib>=3.7
+tqdm>=4.65
+numpy<2
